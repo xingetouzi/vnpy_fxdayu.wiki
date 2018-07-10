@@ -2,7 +2,7 @@
 
 - [安装Anaconda](#安装Anaconda)
 - [安装MongoDB](#安装MongoDB)
-- [安装vn.py](#安装vn.py)
+- [安装vnpy_fxdayu](#安装vnpy_fxdayu)
 
 ## 安装Anaconda
 
