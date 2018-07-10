@@ -6,7 +6,7 @@
 
     * [使用小贴士](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用小贴士)
 
-* [Trader 示例](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Trader 示例)
+* [Trader 示例](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Trader示例)
     * [OKEx](https://github.com/xingetouzi/vnpy_fxdayu/wiki/OKEx)
     * [火币huobi](https://github.com/xingetouzi/vnpy_fxdayu/wiki/火币huobi)
     * [币安binance](https://github.com/xingetouzi/vnpy_fxdayu/wiki/币安binance)
