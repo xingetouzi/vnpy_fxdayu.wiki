@@ -6,10 +6,10 @@
 
     * [使用小贴士](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用小贴士)
 
-* [Trader 示例](https://github.com/xingetouzi/vnpy_fxdayu/wiki/)
-    * [Okex](https://github.com/xingetouzi/vnpy_fxdayu/wiki/)
-    * [火币huobi](https://github.com/xingetouzi/vnpy_fxdayu/wiki/)
-    * [币安binance](https://github.com/xingetouzi/vnpy_fxdayu/wiki/)
+* [Trader 示例](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Trader 示例)
+    * [OKEx](https://github.com/xingetouzi/vnpy_fxdayu/wiki/OKEx)
+    * [火币huobi](https://github.com/xingetouzi/vnpy_fxdayu/wiki/火币huobi)
+    * [币安binance](https://github.com/xingetouzi/vnpy_fxdayu/wiki/币安binance)
 
 * [CTA策略模块](https://github.com/xingetouzi/vnpy_fxdayu/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
     * [文件介绍](https://github.com/xingetouzi/vnpy_fxdayu/wiki/CTA%E7%AD%96%E7%95%A5%E6%A8%A1%E5%9D%97%E6%96%87%E4%BB%B6%E4%BB%8B%E7%BB%8D)
