@@ -1,11 +1,14 @@
 欢迎来到 vnpy_fxdayu 项目的文档Wiki，请使用右侧的目录来查找内容。
 
+目前vnpy_fxdayu基本实现了数字货币在三大交易所的的交易，包括OKEx的期货和现货交易，火币HUOBI和币安BINANCE的现货交易。
+
+项目安装请参考右侧目录中的 "环境安装" 条目。
 
 项目使用方法：
 
 实盘：
 
-找到实盘交易的启动入口vnpy\trader\run_vnpy.py，打开cmd输入python run_vnpy.py运行。
+找到实盘交易的启动入口vnpy\trader\run_vnpy.py，打开cmd进入该文件夹路径，输入python run_vnpy.py运行。
 
 回测：
 
