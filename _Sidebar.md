@@ -3,7 +3,7 @@
 * [环境安装](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85)
 
 * [使用介绍](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用介绍)
-
+    * [账号配置](https://github.com/xingetouzi/vnpy_fxdayu/wiki/账号配置)
     * [使用小贴士](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用小贴士)
 
 * [Trader 示例](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Trader示例)
