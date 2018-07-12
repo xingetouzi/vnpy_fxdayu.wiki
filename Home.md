@@ -2,9 +2,16 @@
 
 目前vnpy_fxdayu基本实现了数字货币在三大交易所的的交易，包括OKEx的期货和现货交易，火币HUOBI和币安BINANCE的现货交易。
 
-项目安装请参考右侧目录中的[环境安装](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85) 条目。
+## 项目特色：
 
-项目使用方法：
+1. 基于Python3完成项目优化；
+2. 回测效率提高；
+3. 持仓信息升级，满足策略中的调用需求；
+4. 交割单的查询
+
+## 项目安装请参考右侧目录中的[环境安装](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85) 条目。
+
+## 项目使用方法：
 
 实盘：
 
