@@ -1,12 +1,21 @@
 from vnpy.trader.vtConstant import EMPTY_STRING, DIRECTION_LONG, DIRECTION_SHORT,OFFSET_OPEN, OFFSET_CLOSE
+
 from vnpy.trader.app.ctaStrategy.ctaTemplate import (CtaTemplate,HistoryData,BarGenerator,ArrayManager)
+
 from collections import defaultdict
+
 import numpy as np
+
 import talib as ta
+
 ########################################################################
+
 class exampleStrategy(CtaTemplate):
+    
     """配对交易策略"""
+
     className = 'exampleStrategy'
+
     author = 'vnpy_fxdayu'
 
     # 策略交易标的
