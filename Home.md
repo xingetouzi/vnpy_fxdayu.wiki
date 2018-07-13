@@ -8,6 +8,7 @@
 2. 回测效率提高；
 3. 持仓信息升级，满足策略中的调用需求；
 4. 交割单的查询
+5. 增加HoldingCurrency对象，用于查询账户持有的各数字货币，或者可以虚拟初始头寸。
 
 ## 项目安装请参考右侧目录中的[环境安装](https://github.com/xingetouzi/vnpy_fxdayu/wiki/Windows%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85) 条目。
 
