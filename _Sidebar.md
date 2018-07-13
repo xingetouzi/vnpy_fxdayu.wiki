@@ -4,6 +4,7 @@
 
 * [使用介绍](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用介绍)
     * [账号配置](https://github.com/xingetouzi/vnpy_fxdayu/wiki/账号配置)
+    * [策略DEMO](https://github.com/xingetouzi/vnpy_fxdayu/wiki/策略DEMO)
     * [实盘策略](https://github.com/xingetouzi/vnpy_fxdayu/wiki/实盘策略)
     * [回测绩效](https://github.com/xingetouzi/vnpy_fxdayu/wiki/回测绩效)
     * [使用小贴士](https://github.com/xingetouzi/vnpy_fxdayu/wiki/使用小贴士)
