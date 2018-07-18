@@ -1,6 +1,6 @@
 现货名称规则示例:
 
-"bchbtc.BINANCE","ethbtc.BINANCE","ltcbtc.BINANCE","btcusdt.BINANCE","adausdt.BINANCE,"ethusdt.BINANCE"
+"BTCUSDT.BINANCE","ETHBTC.BINANCE","ETHUSDT.BINANCE"
 
 下单命令：
 
