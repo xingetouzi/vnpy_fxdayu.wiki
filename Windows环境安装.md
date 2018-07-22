@@ -21,7 +21,7 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 1. 在C:\创建data目录
 2. 在C:\data\目录下创建db和log目录
 
-然后在C:\Program Files\MongoDB\Server\3.4\目录下创建数据库配置文件mongod.cfg，并输入以下内容后保存：
+然后在C:\Program Files\MongoDB\Server\4.0\目录下创建数据库配置文件mongod.cfg，并输入以下内容后保存：
 
     systemLog:
         destination: file
@@ -33,7 +33,7 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 
 在cmd中运行以下内容，安装Windows服务：
 
-    "C:\Program Files\MongoDB\Server\3.4\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\3.4\mongod.cfg" --install
+    "C:\Program Files\MongoDB\Server\4.0\bin\mongod.exe" --config "C:\Program Files\MongoDB\Server\4.0\mongod.cfg" --install
 
 然后启动服务：
 
