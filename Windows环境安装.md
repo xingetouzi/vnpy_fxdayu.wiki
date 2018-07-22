@@ -43,7 +43,7 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 
 ## 安装vnpy_fxdayu
 
-从[Github上的Release页面](https://github.com/xingetouzi/vnpy_fxdayu)下载最新版本并解压。
+从[Github上的代码页面](https://github.com/xingetouzi/vnpy_fxdayu)下载最新版本并解压。
 
 1. 安装插件
 打开解压后的文件夹，按住键盘Shift点击鼠标右键，如果是Win7系统点击“在此处打开命令窗口”运行cmd，如果是Win10系统则点击“在此处打开PowerShell窗口”。输入命令：pip install TA_Lib-0.4.10-cp36-cp36m-win_amd64.whl ，回车并等待安装结束。然后输入：pip install msgpack-0.5.6-cp36-cp36m-win_amd64.whl ，回车结束安装。
