@@ -52,6 +52,6 @@ MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python�
 
 双击install.bat自动执行安装。安装过程中若出现http访问失败等报错，可能是因为网络访问的原因，建议重试。
 
-安装好后，进入之前解压文件夹下的examples/VnTrader，双击VnTrader.bat，即可启动如上图中显示的VnTrader交易系统。
+安装好后，进入之前解压文件夹，双击Run.bat，即可启动VnTrader交易系统。安装完成
    
 
