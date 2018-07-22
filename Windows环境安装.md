@@ -14,7 +14,7 @@
 
 MongoDB是一套基于分布式文件储存的NoSQL数据库系统，在Python中使用十分方便，也是 vnpy_fxdayu 项目所使用的主要数据库，下载的地址：[MongoDB](https://www.mongodb.com/download-center#community)。
 
-安装时同样除了选择自定义安装目录外，建议不要修改任何其他的配置。MongoDB默认安装路径为C:\Program Files\MongoDB\Server\3.4\，以下操作基于该默认路径。
+安装时同样除了选择自定义安装目录外，建议不要修改任何其他的配置。MongoDB默认安装路径为C:\Program Files\MongoDB\Server\4.0\，以下操作基于该默认路径。
 
 创建保存数据用的数据库目录：
 
