@@ -15,7 +15,11 @@ m -> minutes; h -> hours; d -> days; w -> weeks; M -> months
 1d，3d，1w，1M
 
 symbol   	STRING	  YES	
+
 interval	ENUM	  YES	
+
 startTime	LONG	  NO	
+
 endTime	LONG	NO	  
+
 limit	INT	NO	  Default 500; max 1000.
