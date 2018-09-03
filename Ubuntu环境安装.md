@@ -10,21 +10,26 @@ source ~/.bashrc
 
 pip install future
 
-安装依赖项
+安装依赖项：
 执行如下两行命令分别安装应用软件和pip的库
 
 sudo apt-get install mongodb
+
 sudo apt-get install libboost-all-dev
+
 sudo apt-get install cmake
-sudo apt-get install git 
+
 sudo apt-get install libsnappy-dev
+
 sudo apt-get install python-snappy
 
-准备编译工具
+准备编译工具：
+
 apt-get install build-essential
+
 apt-get install python-dev
 
-安装vn.py
+安装vn.py：
 下载vn.py的最新版：https://github.com/xingetouzi/vnpy_fxdayu
 
 解压zip后，打开terminal，运行install.sh脚本来安装vn.py：
