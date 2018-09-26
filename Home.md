@@ -1,6 +1,6 @@
 欢迎来到 vnpy_fxdayu 项目的文档Wiki，请使用右侧的目录来查找内容。
 
-目前vnpy_fxdayu基本实现了数字货币在三大交易所的的交易，包括OKEx的期货和现货交易，火币HUOBI和币安BINANCE的现货交易。
+目前vnpy_fxdayu基本实现了数字货币在三大交易所的的交易，包括OKEx的期货和现货交易，火币HUOBI和币安BINANCE的现货交易，并且保留了CTP期货和外汇OANDA交易所的接口。
 
 ## 项目特色：
 
@@ -20,9 +20,9 @@
 
 实盘：
 
-找到实盘交易的启动入口vnpy\trader\run_vnpy.py，打开cmd进入该文件夹路径，输入python run_vnpy.py运行。
+在下载的文件中，打开example文件夹，按照设置的说明填写配置文件，双击打开 “VNPY - 交易界面.bat” 这个文件，即可进行实盘。同时，我们为数字货币准备了专用的交易界面Crypto_Trader，同样在example文件夹内，双击打开 “VNPY - 数字货币.bat”这个文件，即可进行实盘。
 
 回测：
 
-1、在MongoDB存入历史数据；
-2、找到策略文件夹vnpy\trader\app\ctaEngine\strategy，直接运行Demo，就可以显示回测数据
+1、在MongoDB存入历史数据，范例可在下载的文件内找到loadData文件夹，配置好数据库连接，即可导入提供的数据样本，时间跨度2018年1月1日到1月31日；
+2、在example文件夹内，有两个和回测有关的配置文件，runBacktesting 是回测，runOptimization 是对回测进行优化。同样的，提供了运行的快捷方式，双击 “VNPY-回测” 可以进行回测，双击 “VNPY-并行优化” 可以得到优化结果
