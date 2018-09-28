@@ -46,7 +46,7 @@
 **onBar(self, bar)**
 
 |属性|描述|
-|:--:| :--:|
+|:--| :--|
 |bar.datetime|生成bar的时间| 
 |bar.vtSymbol|bar的品种|
 |bar.open|开盘价|
