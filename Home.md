@@ -34,7 +34,7 @@
 |属性|描述|
 |:--:|:--:| 
 |tick.vtSymbol|tick的品种|
-|tick.datetime|时间|
+|tick.datetime|生成tick的时间|
 |tick.lastPrice|最近一个成交事件的成交价|
 |tick.lastVolume|最近一个成交事件的成交量|
 |tick.askPriceX	|第X挡卖价，X为小于或等于10的整数|
@@ -72,9 +72,9 @@
 |属性|描述|
 |:--:|:--:|
 |order.rejectedinfo|拒单信息|
-|order.direction|方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
-|order.offset|开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
-|order.vtSymbol|order的品种|
+|order.direction|订单方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
+|order.offset|订单开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
+|order.vtSymbol|订单品种|
 |order.price|委托价格|
 |order.totalVolume|委托总量|
 |order.tradedVolume|已成交委托量|
@@ -84,11 +84,11 @@
 
 |属性|描述|
 |:--:|:--:|
-|trade.vtSymbol|trade的品种|
-|trade.price|价格|
-|trade.direction|trade的方向 DIRECTION_LONG DIRECTION_SHORT|
+|trade.vtSymbol|本次成交的品种|
+|trade.price|本次成交成交均价|
+|trade.direction|本次成交方向 DIRECTION_LONG DIRECTION_SHORT|
 |trade.offset|开仓还是平仓 OFFSET_OPEN OFFSET_CLOSE|
-|trade.volume|交易量|
+|trade.volume|本次成交量|
 
 **仓位信息**
 
