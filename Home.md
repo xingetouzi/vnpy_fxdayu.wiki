@@ -88,8 +88,8 @@
 |:--:|:--:|
 |trade.vtSymbol|本次成交的品种|
 |trade.price|本次成交成交均价|
-|trade.direction|本次成交方向 DIRECTION_LONG DIRECTION_SHORT|
-|trade.offset|开仓还是平仓 OFFSET_OPEN OFFSET_CLOSE|
+|trade.direction|成交方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
+|trade.offset|开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
 |trade.volume|本次成交量|
 
 **仓位信息**
@@ -97,15 +97,15 @@
 |属性|描述|
 |:--:|:--:|
 |posDict|字典储存的持仓信息|
-|vtSymbol+"_LONG"|vtSymbol多仓仓位|
-|vtSymbol+"_SHORT"|vtSymbol空仓仓位|
+|symbol+"_LONG"|对应品种的多头仓位|
+|symbol+"_SHORT"|对应品种的空头仓位|
 
 调用示例：self.posDict['BTC18'+'_LONG']
 
 |属性|描述|
 |:--:|:--:|
 |eveningDict|字典储存的可平仓信息|
-|vtSymbol+"_LONG"|vtSymbol多仓可平量|
-|vtSymbol+"_SHORT"|vtSymbol空仓可平量|
+|symbol+"_LONG"|对应品种的多仓可平量|
+|symbol+"_SHORT"|对应品种的空仓可平量|
 
 调用示例：self.eveningDict['BTC18'+'_LONG']
