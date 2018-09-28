@@ -58,7 +58,7 @@
 
 |属性|描述|
 |:--:| :--:|
-"|order.status|order状态 未成交：STATUS_NOTTRADED,已撤销：STATUS_CANCELED,
+|order.status|order状态 未成交：STATUS_NOTTRADED,已撤销：STATUS_CANCELED,
 部分成交：STATUS_PARTTRADED, 全部成交：STATUS_ALLTRADED，
  拒单：STATUS_REJECTED， 未知：STATUS_UNKNOWN|"
 |order.rejectedinfo|如果订单被拒，会返回拒单信息，请到各交易所的API文档查看对应的拒单原因|
