@@ -32,16 +32,17 @@
 onTick(self, tick)
 
 **onTick(self, tick)**
+
 |属性|描述|
-|:--:| :--:| 
-|tick.vtSymbol	|tick的品种|
-|tick.datetime	|时间|
-|tick.lastPrice	|最近一个成交事件的成交价|
-|tick.lastVolume	|最近一个成交事件的成交量|
+|:--:|:--:| 
+|tick.vtSymbol|tick的品种|
+|tick.datetime|时间|
+|tick.lastPrice|最近一个成交事件的成交价|
+|tick.lastVolume|最近一个成交事件的成交量|
 |tick.askPriceX	|第X挡卖价，X为小于或等于10的整数|
-|tick.askVolumeX	|第X挡卖量，X为小于或等于10的整数|
+|tick.askVolumeX|第X挡卖量，X为小于或等于10的整数|
 |tick.bidPriceX	|第X档买价，X为小于或等于10的整数|
-|tick.bidVolumeX	|第X档买量，X为小于或等于10的整数|
+|tick.bidVolumeX|第X档买量，X为小于或等于10的整数|
 
 
 
