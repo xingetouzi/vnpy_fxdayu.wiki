@@ -88,9 +88,13 @@
 **仓位信息**
 
 |属性|描述|
+|:--:|:--:|
 |posDict|字典储存的持仓信息|
 |vtSymbol+"_LONG"|vtSymbol多仓仓位|
 |vtSymbol+"_SHORT"|vtSymbol空仓仓位|
+
+|属性|描述|
+|:--:|:--:|
 |eveningDict|字典储存的可平仓信息|
 |vtSymbol+"_LONG"|vtSymbol多仓可平量|
 |vtSymbol+"_SHORT"|vtSymbol空仓可平量|
