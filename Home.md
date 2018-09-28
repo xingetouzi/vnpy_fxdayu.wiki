@@ -66,6 +66,11 @@
 |STATUS_ALLTRADED|全部成交|
 |STATUS_REJECTED|拒单|
 |STATUS_UNKNOWN|未知|
+
+调用示例: order.status == STATUS_CANCELLED
+
+|属性|描述|
+|:--:|:--:|
 |order.rejectedinfo|拒单信息|
 |order.direction|方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
 |order.offset|开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
@@ -93,8 +98,12 @@
 |vtSymbol+"_LONG"|vtSymbol多仓仓位|
 |vtSymbol+"_SHORT"|vtSymbol空仓仓位|
 
+调用示例：self.posDict['BTC18'+'_LONG']
+
 |属性|描述|
 |:--:|:--:|
 |eveningDict|字典储存的可平仓信息|
 |vtSymbol+"_LONG"|vtSymbol多仓可平量|
 |vtSymbol+"_SHORT"|vtSymbol空仓可平量|
+
+调用示例：self.eveningDict['BTC18'+'_LONG']
