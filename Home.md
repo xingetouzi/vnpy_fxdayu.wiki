@@ -46,7 +46,8 @@
 **onBar(self, bar)**
 
 |属性|描述|
-|:--:| :--:| 
+|:--:| :--:|
+|bar.datetime|生成bar的时间| 
 |bar.vtSymbol|bar的品种|
 |bar.open|开盘价|
 |bar.high|最高价|
@@ -75,6 +76,7 @@
 |order.thisTradedVolume|本次成交量|
 
 **onTrade(self,order)**
+
 |属性|描述|
 |:--:|:--:|
 |trade.vtSymbol|trade的品种|
@@ -84,6 +86,7 @@
 |trade.volume|交易量|
 
 **仓位信息**
+
 |属性|描述|
 |posDict|字典储存的持仓信息|
 |vtSymbol+"_LONG"|vtSymbol多仓仓位|
