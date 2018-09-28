@@ -80,6 +80,8 @@
 |order.tradedVolume|已成交委托量|
 |order.thisTradedVolume|本次成交量|
 
+注：拒单返回ErrorCode，请到对应交易所的API文档查询ErrorCode信息
+
 **onTrade(self,order)**
 
 |属性|描述|
