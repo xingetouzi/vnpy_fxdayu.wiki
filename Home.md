@@ -32,7 +32,7 @@
 **onTick(self, tick)**
 
 |属性|描述|
-|:--:|:--:| 
+|:--| :--|
 |tick.vtSymbol|tick的品种|
 |tick.datetime|生成tick的时间|
 |tick.lastPrice|最近一个成交事件的成交价|
@@ -58,7 +58,7 @@
 **onOrder(self,order)**
 
 |属性|描述|
-|:--:|:--:|
+|:--| :--|
 |order.status|订单状态，有以下几种|
 |STATUS_NOTTRADED|未成交|
 |STATUS_CANCELED|已撤销|
@@ -70,7 +70,7 @@
 调用示例: order.status == STATUS_CANCELLED
 
 |属性|描述|
-|:--:|:--:|
+|:--| :--|
 |order.rejectedinfo|拒单信息|
 |order.direction|订单方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
 |order.offset|订单开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
@@ -85,7 +85,7 @@
 **onTrade(self,order)**
 
 |属性|描述|
-|:--:|:--:|
+|:--| :--|
 |trade.vtSymbol|本次成交的品种|
 |trade.price|本次成交成交均价|
 |trade.direction|成交方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
@@ -95,7 +95,7 @@
 **仓位信息**
 
 |属性|描述|
-|:--:|:--:|
+|:--| :--|
 |posDict|字典储存的持仓信息|
 |symbol+"_LONG"|对应品种的多头仓位|
 |symbol+"_SHORT"|对应品种的空头仓位|
@@ -103,7 +103,7 @@
 调用示例：self.posDict['BTC18'+'_LONG']
 
 |属性|描述|
-|:--:|:--:|
+|:--| :--|
 |eveningDict|字典储存的可平仓信息|
 |symbol+"_LONG"|对应品种的多仓可平量|
 |symbol+"_SHORT"|对应品种的空仓可平量|
