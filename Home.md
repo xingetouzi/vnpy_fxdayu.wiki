@@ -26,3 +26,15 @@
 
 1、在MongoDB存入历史数据，范例可在下载的文件内找到loadData文件夹，配置好数据库连接，即可导入提供的数据样本，时间跨度2018年1月1日到1月31日；
 2、在example文件夹内，有两个和回测有关的配置文件，runBacktesting 是回测，runOptimization 是对回测进行优化。同样的，提供了运行的快捷方式，双击 “VNPY-回测” 可以进行回测，双击 “VNPY-并行优化” 可以得到优化结果
+
+## 属性说明
+
+onTick(self, tick)
+tick.vtSymbol	tick的品种
+tick.datetime	时间
+tick.lastPrice	最近一个成交事件的成交价
+tick.lastVolume	最近一个成交事件的成交量
+tick.askPriceX	第X挡卖价，X为小于或等于10的整数
+tick.askVolumeX	第X挡卖量，X为小于或等于10的整数
+tick.bidPriceX	第X档买价，X为小于或等于10的整数
+tick.bidVolumeX	第X档买量，X为小于或等于10的整数
