@@ -57,13 +57,17 @@
 **onOrder(self,order)**
 
 |属性|描述|
-|:--:| :--:|
-|order.status|order状态 未成交：STATUS_NOTTRADED,已撤销：STATUS_CANCELED,
-部分成交：STATUS_PARTTRADED, 全部成交：STATUS_ALLTRADED，
- 拒单：STATUS_REJECTED， 未知：STATUS_UNKNOWN|"
-|order.rejectedinfo|如果订单被拒，会返回拒单信息，请到各交易所的API文档查看对应的拒单原因|
-|order.direction|order的方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
-|order.offset|开仓还是平仓 开：OFFSET_OPEN 平：OFFSET_CLOSE|
+|:--:|:--:|
+|order.status|订单状态，有以下几种|
+|STATUS_NOTTRADED|未成交|
+|STATUS_CANCELED|已撤销|
+|STATUS_PARTTRADED|部分成交|
+|STATUS_ALLTRADED|全部成交|
+|STATUS_REJECTED|拒单|
+|STATUS_UNKNOWN|未知|
+|order.rejectedinfo|拒单信息|
+|order.direction|方向 多：DIRECTION_LONG 空：DIRECTION_SHORT|
+|order.offset|开平 开：OFFSET_OPEN 平：OFFSET_CLOSE|
 |order.vtSymbol|order的品种|
 |order.price|委托价格|
 |order.totalVolume|委托总量|
