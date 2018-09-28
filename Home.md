@@ -32,7 +32,6 @@
 onTick(self, tick)
 
 **onTick(self, tick)**
-
 |属性|描述|
 |:--:|:--:| 
 |tick.vtSymbol|tick的品种|
@@ -45,7 +44,12 @@ onTick(self, tick)
 |tick.bidVolumeX|第X档买量，X为小于或等于10的整数|
 
 
-
+**onBar(self, bar)**
 |属性|描述|
 |:--:| :--:| 
-|  |  |
+|bar.vtSymbol|bar的品种|
+|bar.open|开盘价|
+|bar.high|最高价|
+|bar.low|最低价|
+|bar.close|收盘价|
+|bar.volume|成交量|
