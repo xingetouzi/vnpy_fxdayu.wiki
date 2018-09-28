@@ -73,3 +73,21 @@
 |order.totalVolume|委托总量|
 |order.tradedVolume|已成交委托量|
 |order.thisTradedVolume|本次成交量|
+
+**onTrade(self,order)**
+|属性|描述|
+|:--:|:--:|
+|trade.vtSymbol|trade的品种|
+|trade.price|价格|
+|trade.direction|trade的方向 DIRECTION_LONG DIRECTION_SHORT|
+|trade.offset|开仓还是平仓 OFFSET_OPEN OFFSET_CLOSE|
+|trade.volume|交易量|
+
+**仓位信息**
+|属性|描述|
+|posDict|字典储存的持仓信息|
+|vtSymbol+"_LONG"|vtSymbol多仓仓位|
+|vtSymbol+"_SHORT"|vtSymbol空仓仓位|
+|eveningDict|字典储存的可平仓信息|
+|vtSymbol+"_LONG"|vtSymbol多仓可平量|
+|vtSymbol+"_SHORT"|vtSymbol空仓可平量|
