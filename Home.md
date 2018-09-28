@@ -32,6 +32,7 @@
 onTick(self, tick)
 
 **onTick(self, tick)**
+
 |属性|描述|
 |:--:|:--:| 
 |tick.vtSymbol|tick的品种|
@@ -45,6 +46,7 @@ onTick(self, tick)
 
 
 **onBar(self, bar)**
+
 |属性|描述|
 |:--:| :--:| 
 |bar.vtSymbol|bar的品种|
